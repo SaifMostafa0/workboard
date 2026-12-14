@@ -114,7 +114,7 @@ jobs:
       # Thresholds, URLs, run count, and the preview server all live in
       # lighthouse-budget.json rather than in this workflow.
       - name: Run Lighthouse CI against the production preview
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: ./lighthouse-budget.json
           uploadArtifacts: true
